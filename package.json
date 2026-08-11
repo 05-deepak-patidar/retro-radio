@@ -1,0 +1,34 @@
+{
+  "name": "retro-radio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Retro Radio — an illustrated, radio-themed walk through 90s India memory scenes.",
+  "author": "Deepak Patidar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/05-deepak-patidar/retro-radio.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "sharp": "^0.35.3"
+  }
+}
